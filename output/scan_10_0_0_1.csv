@@ -1,0 +1,2 @@
+﻿port,protocol,state,service,banner
+22,tcp,open,ssh,
